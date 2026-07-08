@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="@drawable/bg_gradient">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Geo Moment Diary"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#071835"
+        android:letterSpacing="0.05"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Create and Capture Your Own Journey."
+        android:textSize="14sp"
+        android:textColor="#071835"
+        android:layout_marginBottom="48dp"/>
+
+    <EditText
+        android:id="@+id/etUsername"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="Username"
+        android:textColorHint="#E0E0E0"
+        android:textColor="#FFFFFF"
+        android:paddingHorizontal="20dp"
+        android:background="@drawable/bg_input"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="Password"
+        android:textColorHint="#E0E0E0"
+        android:textColor="#FFFFFF"
+        android:inputType="textPassword"
+        android:paddingHorizontal="20dp"
+        android:background="@drawable/bg_input"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="SIGN IN"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#0F2027"
+        android:backgroundTint="#00E5FF"
+        app:cornerRadius="16dp" xmlns:app="http://schemas.android.com/apk/res-auto"/>
+</LinearLayout>
